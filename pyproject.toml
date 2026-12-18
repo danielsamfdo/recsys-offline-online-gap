@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "recsys-offline-online-gap"
+version = "0.1.0"
+description = "Measure whether your offline recommender metric predicts online outcomes: ranking metrics, drift, gap correlation, and IPS/SNIPS off-policy estimation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "Daniel Sam Pete Thiyagu" },
+]
+keywords = ["recommender-systems", "offline-evaluation", "off-policy", "ndcg", "drift"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+recsys-gap = "recsys_gap.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/recsys_gap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

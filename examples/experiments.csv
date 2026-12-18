@@ -1,0 +1,6 @@
+name,offline,online
+popularity-baseline,0.42,0.031
+matrix-factorization,0.47,0.034
+two-tower-v1,0.51,0.033
+two-tower-v2,0.54,0.032
+reranker-v1,0.58,0.030
